@@ -1,0 +1,6 @@
+@Friocima_API_HostAddress = http://localhost:5188
+
+GET {{Friocima_API_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

@@ -1,0 +1,11 @@
+{
+  "version": 2,
+  "dgSpecHash": "wUsDXQ9Zb4E=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\javier\\source\\repos\\Friocima\\Friocima API\\Friocima API.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\javier\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.16\\microsoft.aspnetcore.openapi.10.0.16.nupkg.sha512",
+    "C:\\Users\\javier\\.nuget\\packages\\microsoft.openapi\\2.13.0\\microsoft.openapi.2.13.0.nupkg.sha512"
+  ],
+  "logs": []
+}
