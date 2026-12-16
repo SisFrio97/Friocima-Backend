@@ -1,23 +1,23 @@
 {
   "format": 1,
   "restore": {
-    "C:\\Users\\javier\\source\\repos\\Friocima\\Friocima API\\Friocima API.csproj": {}
+    "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\Friocima API.csproj": {}
   },
   "projects": {
-    "C:\\Users\\javier\\source\\repos\\Friocima\\Friocima API\\Friocima API.csproj": {
+    "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\Friocima API.csproj": {
       "version": "1.0.0",
       "restore": {
-        "projectUniqueName": "C:\\Users\\javier\\source\\repos\\Friocima\\Friocima API\\Friocima API.csproj",
+        "projectUniqueName": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\Friocima API.csproj",
         "projectName": "Friocima API",
-        "projectPath": "C:\\Users\\javier\\source\\repos\\Friocima\\Friocima API\\Friocima API.csproj",
-        "packagesPath": "C:\\Users\\javier\\.nuget\\packages\\",
-        "outputPath": "C:\\Users\\javier\\source\\repos\\Friocima\\Friocima API\\obj\\",
+        "projectPath": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\Friocima API.csproj",
+        "packagesPath": "C:\\Users\\ingen\\.nuget\\packages\\",
+        "outputPath": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\obj\\",
         "projectStyle": "PackageReference",
         "fallbackFolders": [
           "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
         ],
         "configFilePaths": [
-          "C:\\Users\\javier\\AppData\\Roaming\\NuGet\\NuGet.Config",
+          "C:\\Users\\ingen\\AppData\\Roaming\\NuGet\\NuGet.Config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.FallbackLocation.config",
           "C:\\Program Files (x86)\\NuGet\\Config\\Microsoft.VisualStudio.Offline.config"
         ],
@@ -55,6 +55,10 @@
             "Microsoft.AspNetCore.OpenApi": {
               "target": "Package",
               "version": "[10.0.16, )"
+            },
+            "Npgsql": {
+              "target": "Package",
+              "version": "[11.0.0, )"
             }
           },
           "imports": [

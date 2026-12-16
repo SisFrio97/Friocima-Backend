@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("Friocima API")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+7095a70e6e715f0da712aeb92b75fc3c048566e1")]
 [assembly: System.Reflection.AssemblyProductAttribute("Friocima API")]
 [assembly: System.Reflection.AssemblyTitleAttribute("Friocima API")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

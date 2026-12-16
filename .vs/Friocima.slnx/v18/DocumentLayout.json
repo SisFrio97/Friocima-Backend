@@ -1,7 +1,31 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\javier\\source\\repos\\Friocima\\",
-  "Documents": [],
+  "WorkspaceRootPath": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{98E7C985-EA0F-036B-3D29-53947C7E9CB3}|Friocima API\\Friocima API.csproj|c:\\users\\ingen\\source\\repos\\backend\\friocima\\friocima-backend\\friocima api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98E7C985-EA0F-036B-3D29-53947C7E9CB3}|Friocima API\\Friocima API.csproj|solutionrelative:friocima api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|\\\\HPSERVER\\Pub25\\DEP_SISTEMAS\\Friocima Checadas Aplicacion Web\\Generados\\web.config||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98E7C985-EA0F-036B-3D29-53947C7E9CB3}|Friocima API\\Friocima API.csproj|c:\\users\\ingen\\source\\repos\\backend\\friocima\\friocima-backend\\friocima api\\services\\asistenciaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98E7C985-EA0F-036B-3D29-53947C7E9CB3}|Friocima API\\Friocima API.csproj|solutionrelative:friocima api\\services\\asistenciaservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98E7C985-EA0F-036B-3D29-53947C7E9CB3}|Friocima API\\Friocima API.csproj|c:\\users\\ingen\\source\\repos\\backend\\friocima\\friocima-backend\\friocima api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{98E7C985-EA0F-036B-3D29-53947C7E9CB3}|Friocima API\\Friocima API.csproj|solutionrelative:friocima api\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98E7C985-EA0F-036B-3D29-53947C7E9CB3}|Friocima API\\Friocima API.csproj|c:\\users\\ingen\\source\\repos\\backend\\friocima\\friocima-backend\\friocima api\\models\\asistenciamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98E7C985-EA0F-036B-3D29-53947C7E9CB3}|Friocima API\\Friocima API.csproj|solutionrelative:friocima api\\models\\asistenciamodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{98E7C985-EA0F-036B-3D29-53947C7E9CB3}|Friocima API\\Friocima API.csproj|c:\\users\\ingen\\source\\repos\\backend\\friocima\\friocima-backend\\friocima api\\controllers\\asistenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{98E7C985-EA0F-036B-3D29-53947C7E9CB3}|Friocima API\\Friocima API.csproj|solutionrelative:friocima api\\controllers\\asistenciacontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
@@ -9,11 +33,89 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": -1,
+          "SelectedChildIndex": 5,
           "Children": [
             {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "web.config",
+              "DocumentMoniker": "\\\\HPSERVER\\Pub25\\DEP_SISTEMAS\\Friocima Checadas Aplicacion Web\\Generados\\web.config",
+              "ToolTip": "\\\\HPSERVER\\Pub25\\DEP_SISTEMAS\\Friocima Checadas Aplicacion Web\\Generados\\web.config",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000601|",
+              "WhenOpened": "2026-12-15T16:44:16.692Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%3"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "AsistenciaController.cs",
+              "DocumentMoniker": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\Controllers\\AsistenciaController.cs",
+              "RelativeDocumentMoniker": "Friocima API\\Controllers\\AsistenciaController.cs",
+              "ToolTip": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\Controllers\\AsistenciaController.cs",
+              "RelativeToolTip": "Friocima API\\Controllers\\AsistenciaController.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAYwBEAAABTAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T20:34:12.696Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "AsistenciaService.cs",
+              "DocumentMoniker": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\Services\\AsistenciaService.cs",
+              "RelativeDocumentMoniker": "Friocima API\\Services\\AsistenciaService.cs",
+              "ToolTip": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\Services\\AsistenciaService.cs",
+              "RelativeToolTip": "Friocima API\\Services\\AsistenciaService.cs",
+              "ViewState": "AgIAACYAAAAAAAAAAAAgwDUAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T20:21:46.81Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AsistenciaModel.cs",
+              "DocumentMoniker": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\Models\\AsistenciaModel.cs",
+              "RelativeDocumentMoniker": "Friocima API\\Models\\AsistenciaModel.cs",
+              "ToolTip": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\Models\\AsistenciaModel.cs",
+              "RelativeToolTip": "Friocima API\\Models\\AsistenciaModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T20:15:47.186Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\appsettings.json",
+              "RelativeDocumentMoniker": "Friocima API\\appsettings.json",
+              "ToolTip": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\appsettings.json",
+              "RelativeToolTip": "Friocima API\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-12-14T20:08:59.707Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\Program.cs",
+              "RelativeDocumentMoniker": "Friocima API\\Program.cs",
+              "ToolTip": "C:\\Users\\ingen\\source\\repos\\Backend\\Friocima\\Friocima-Backend\\Friocima API\\Program.cs",
+              "RelativeToolTip": "Friocima API\\Program.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-14T20:03:17.67Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
             }
           ]
         }
